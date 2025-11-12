@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="https://ik.imagekit.io/pcpeetp69/logo.png?updatedAt=1748267666362" type="image/png">
+  <title>Ocular Disease Prediction</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    .bg {
+      display: block !important;
+      height: 100vh;
+    }
+    @media only screen and (max-width: 768px) {
+      .bg {
+        background-image: url('bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        width: 100%;
+      }
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-white shadow z-50" data-aos="fade-down">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center py-4">
+        <div class="text-2xl font-bold text-blue-900">Ocular Disease Prediction</div>
+        <nav class="hidden md:flex space-x-6 text-blue-800 font-medium relative">
+          <a href="index.html" class="hover:text-blue-600">Home</a>
+          <a href="about.html" class="hover:text-blue-600">About</a>
+          <a href="preventions.html" class="hover:text-blue-600">Preventions</a>
+          <a href="resources.html" class="hover:text-blue-600">Resources</a>
+          <a href="contact.html" class="hover:text-blue-600">Contact</a>
+        </nav>
+        <button class="md:hidden text-blue-900" onclick="toggleMobileMenu()">Menu</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-200 px-4 py-3 space-y-2">
+      <a href="index.html" class="block text-blue-800 hover:text-blue-600">Home</a>
+      <a href="about.html" class="block text-blue-800 hover:text-blue-600">About</a>
+      <a href="contact.html" class="block text-blue-800 hover:text-blue-600">Contact</a>
+     <a href="resources.html" class="block text-blue-800 hover:text-blue-600">Resources</a>
+      <a href="preventions.html" class="block text-blue-800 hover:text-blue-600">Preventions</a>
+      <div>
+        <button onclick="toggleMobileDropdown()" class="w-full text-left text-blue-800 hover:text-blue-600">Resources</button>
+        <div id="mobileDropdownMenu" class="hidden pl-4 space-y-1">
+          <a href="https://www.nei.nih.gov/learn-about-eye-health" class="block hover:text-blue-600">NEI</a>
+          <a href="https://www.aao.org/eye-health" class="block hover:text-blue-600">AAO</a>
+          <a href="https://en.wikipedia.org/wiki/Eye_disease" class="block hover:text-blue-600">More</a>
+        </div>
+      </div>
+      <a href="contact.html" class="block text-blue-800 hover:text-blue-600">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="bg" class="pt-20 md:pt-28 bg-cover bg-center h-[90vh] flex items-center justify-center text-white text-center" style="background-image: url(https://ik.imagekit.io/pcpeetp69/bg.jpg?updatedAt=1748267650350);" data-aos="zoom-in">
+    <div class="bg-black/60 p-8 rounded-lg">
+      <h1 class="text-5xl font-bold mb-4">Ocular Disease Prediction</h1>
+      <p class="text-xl mb-6">"Early detection is the key to saving vision."</p>
+      <a href="#uploadsec" class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-md text-lg transition">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Upload Section -->
+  <section id="uploadsec" class="max-w-7xl mx-auto px-4 py-16 text-center" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-blue-900 mb-4">Upload Image here</h2>
+    <div class="flex justify-center items-center flex-col">
+      <iframe src="https://aaryakelkar11-fybtech-project.hf.space" width="100%" height="600" style="border:none;"></iframe>
+      <p id="descriptionText" class="mt-2 text-gray-600"></p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="bg-gray-100 py-16" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div data-aos="fade-right">
+        <h3 class="text-3xl font-semibold text-blue-900 mb-3">Why Use Our Ocular Disease Prediction Tool?</h3>
+        <p class="text-gray-700 mb-4">Our tool is designed to assist healthcare professionals and individuals in identifying early signs of ocular diseases &</p>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+          <li>Mobile friendly</li>
+          <li>Accessible and Easy to use</li>
+          <li>Fast Results</li>
+        </ul>
+      </div>
+      <div class="h-64 bg-gray-300 rounded-lg flex items-center justify-center" data-aos="fade-left">
+        <img src="https://ik.imagekit.io/pcpeetp69/img.webp?updatedAt=1748267649131" alt="icon"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="bg-blue-900 text-white text-center py-16" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-4">Feedback can always help</h2>
+    <p class="text-lg mb-6">Give your feedback here</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdkMNepG3uzGC9Uyp6bOKtz-Og2eMGWyl7rVM1vuAn0yfjrbg/viewform?usp=publish-editor" class="bg-white text-blue-800 font-semibold px-6 py-3 rounded-lg hover:bg-gray-200 transition">Contact Us</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-8" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-6 text-sm">
+      <div>
+        <h4 class="font-bold text-white mb-2">About</h4>
+        <p>Helping people see better with smart technology.</p>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Quick Links</h4>
+        <ul class="space-y-1">
+          <li><a href="index.html" class="hover:underline">Home</a></li>
+          <li><a href="about.html" class="hover:underline">About</a></li>
+          <li><a href="preventions.html" class="hover:underline">Preventions</a></li>
+          <li><a href="contact.html" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-white mb-2">Contact</h4>
+        <p>Email: ODPW@gmail.com</p>
+        <p>Phone: +91 234 567 8900</p>
+      </div>
+    </div>
+    <div class="text-center text-gray-500 mt-6">&copy; 2025 OCPW. All rights reserved.</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    function toggleDropdown() {
+      const dropdown = document.getElementById('dropdownMenu');
+      dropdown.classList.toggle('hidden');
+    }
+
+    function toggleMobileDropdown() {
+      const mobileDropdown = document.getElementById('mobileDropdownMenu');
+      mobileDropdown.classList.toggle('hidden');
+    }
+  </script>
+
+</body>
+</html>

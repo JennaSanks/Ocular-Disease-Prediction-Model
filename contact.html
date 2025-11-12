@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="https://ik.imagekit.io/pcpeetp69/logo.png?updatedAt=1748267666362" type="image/png">
+  <title>Contact Us - OcularAI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Navigation -->
+  <header class="bg-white shadow-md sticky top-0 z-50" data-aos="fade-down">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-800">OcularAI</h1>
+      <nav class="space-x-6 text-sm font-medium hidden md:flex">
+        <a href="index.html" class="hover:text-blue-700">Home</a>
+        <a href="about.html" class="hover:text-blue-700">About</a>
+        <a href="preventions.html" class="hover:text-blue-600">Preventions</a>
+        <a href="resources.html" class="hover:text-blue-700">Resources</a>
+        <a href="contact.html" class="text-blue-600 font-semibold">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-[60vh] flex items-center justify-center bg-cover bg-center" style="background-image: url('img2.png');" data-aos="zoom-in">
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-900/70 to-blue-700/40"></div>
+    <div class="relative z-10 text-center text-white">
+      <h2 class="text-5xl font-extrabold mb-2" data-aos="fade-up">Get in Touch</h2>
+      <p class="text-lg" data-aos="fade-up" data-aos-delay="100">Have questions or want to collaborate? We'd love to hear from you!</p>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section class="py-20 px-4 bg-gray-50" data-aos="fade-up">
+    <div class="max-w-3xl mx-auto bg-white p-8 rounded-lg shadow-md">
+      <h3 class="text-3xl font-bold text-blue-800 mb-6 text-center" data-aos="fade-up">Contact Us</h3>
+      <form action="https://formsubmit.co/sanskrutilambe@gmail.com" method="POST">
+          <label for="name" class="block text-sm font-medium text-gray-700">Your Name</label>
+          <input type="text" id="name" name="name" required class="w-full px-4 py-2 mt-1 border rounded-md focus:ring-2 focus:ring-blue-500">
+
+          <label for="email" class="block text-sm font-medium text-gray-700">Your Email</label>
+          <input type="email" id="email" name="email" required class="w-full px-4 py-2 mt-1 border rounded-md focus:ring-2 focus:ring-blue-500">
+
+          <label for="message" class="block text-sm font-medium text-gray-700">Your Message</label>
+          <textarea id="message" name="message" rows="5" required class="w-full px-4 py-2 mt-1 border rounded-md focus:ring-2 focus:ring-blue-500"></textarea>
+
+          <button type="submit" class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-2 rounded-md transition">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-white text-center py-6 mt-10" data-aos="fade-up">
+    <p class="text-sm">© 2025 OcularAI. All rights reserved.</p>
+    <p class="text-xs mt-1">"Enhancing vision through innovation."</p>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+</body>
+</html>

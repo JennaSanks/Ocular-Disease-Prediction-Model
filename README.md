@@ -1,63 +1,49 @@
-# Ocular Disease Prediction Model
+# Ocular Disease Awareness Website
 
-An AI-powered deep learning project that predicts ocular diseases from retinal (fundus) images using a Convolutional Neural Network (CNN). The objective of this project is to assist in the early detection and classification of eye diseases through automated image analysis.
+A responsive and informative website designed to spread awareness about common ocular diseases, their symptoms, prevention methods, and available resources. The website provides educational content through a clean and user-friendly interface, making eye health information easily accessible.
 
 ---
 
 ## Features
 
-- Predicts ocular diseases from retinal images.
-- Built using TensorFlow/Keras.
-- Image preprocessing and data augmentation.
-- Generates predictions with confidence scores.
-- Modular and easy-to-understand project structure.
-- Easily extendable for additional disease classes.
+- Responsive and user-friendly design.
+- Homepage introducing ocular diseases.
+- About page with project information.
+- Prevention tips for maintaining eye health.
+- Educational resources on common eye diseases.
+- Contact page for user inquiries.
+- High-quality images for better visual understanding.
 
 ---
 
 ## Technologies Used
 
-- Python 3.x
-- TensorFlow / Keras
-- NumPy
-- Pandas
-- OpenCV
-- Matplotlib
-- Scikit-learn
-- Jupyter Notebook
+- HTML5
+- CSS3
+- JavaScript
 
 ---
 
 ## Project Structure
 
 ```text
-Ocular-Disease-Prediction-Model/
+Ocular-Disease-Awareness-Website/
 │
-├── dataset/                 # Dataset (not included)
-├── models/                  # Saved trained models
-├── notebooks/               # Jupyter notebooks
-├── images/                  # Sample images
-├── train.py                 # Model training script
-├── predict.py               # Prediction script
-├── requirements.txt         # Project dependencies
+├── index.html
+├── about.html
+├── preventions.html
+├── resources.html
+├── contact.html
 ├── README.md
-└── LICENSE
+│
+├── logo.png
+├── bg.jpg
+├── disease2.jpg
+├── glucoma.jpg
+├── img.webp
+├── img2.png
+└── img3.jpg
 ```
-
----
-
-## Dataset
-
-The model is trained using retinal fundus images for ocular disease classification.
-
-Example classes include:
-
-- Normal
-- Cataract
-- Diabetic Retinopathy
-- Glaucoma
-
-**Note:** The dataset is not included in this repository because of its size. Public datasets such as ODIR or Kaggle retinal image datasets can be used.
 
 ---
 
@@ -66,65 +52,61 @@ Example classes include:
 Clone the repository:
 
 ```bash
-git clone https://github.com/JennaSanks/Ocular-Disease-Prediction-Model.git
-cd Ocular-Disease-Prediction-Model
+git clone https://github.com/your-username/ocular-disease-awareness-website.git
+cd ocular-disease-awareness-website
 ```
 
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
+Since this is a static website, no additional dependencies are required.
 
 ---
 
-## Training
+## Running the Project
 
-Run the training script:
+Open the `index.html` file in any modern web browser.
 
-```bash
-python train.py
-```
+Alternatively, use the **Live Server** extension in Visual Studio Code for a better development experience.
 
 ---
 
-## Prediction
+## Website Pages
 
-To predict the disease from an input image:
+### Home
+Provides an introduction to ocular diseases and the purpose of the website.
 
-```bash
-python predict.py --image path/to/image.jpg
-```
+### About
+Describes the project's objectives and importance.
 
-Example output:
+### Preventions
+Offers practical tips and best practices for maintaining healthy eyesight and preventing common eye diseases.
 
-```text
-Prediction : Glaucoma
-Confidence : 97.3%
-```
+### Resources
+Contains educational information and helpful references related to eye health.
+
+### Contact
+Allows users to get in touch through the provided contact information or form.
 
 ---
 
-## Model Workflow
+## Project Workflow
 
-1. Load the dataset.
-2. Preprocess retinal images.
-3. Apply data augmentation.
-4. Train the CNN model.
-5. Evaluate model performance.
-6. Save the trained model.
-7. Predict diseases on new images.
+1. Open the homepage.
+2. Navigate through the different sections using the navigation menu.
+3. Learn about common ocular diseases.
+4. Explore prevention methods.
+5. Access educational resources.
+6. Contact the website administrators if needed.
 
 ---
 
 ## Future Improvements
 
-- Improve classification accuracy.
-- Support additional ocular diseases.
-- Deploy using Flask or FastAPI.
-- Develop a web-based interface.
-- Add Grad-CAM for model explainability.
-- Optimize the model for real-time inference.
+- Add disease search functionality.
+- Integrate symptom checker.
+- Include interactive quizzes on eye health.
+- Support multiple languages.
+- Improve accessibility features.
+- Add dark mode.
+- Connect a backend for contact form submissions.
 
 ---
 
@@ -133,23 +115,7 @@ Confidence : 97.3%
 Contributions are welcome.
 
 1. Fork the repository.
-2. Create a new feature branch.
+2. Create a feature branch.
 3. Commit your changes.
 4. Push the branch.
 5. Open a Pull Request.
-
----
-
-## Disclaimer
-
-This project is intended for educational and research purposes only. It should not be used as a replacement for professional medical diagnosis or treatment.
-
----
-
-## Acknowledgements
-
-- TensorFlow
-- Keras
-- OpenCV
-- Scikit-learn
-- Public retinal image datasets such as ODIR and Kaggle.

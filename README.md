@@ -140,12 +140,6 @@ Contributions are welcome.
 
 ---
 
-## License
-
-This project is licensed under the MIT License.
-
----
-
 ## Disclaimer
 
 This project is intended for educational and research purposes only. It should not be used as a replacement for professional medical diagnosis or treatment.
